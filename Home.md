@@ -3,7 +3,7 @@
 
 ## Authentication:
 
-Private endpoints require a valid **token** to be included in the header of the request. A token can be acquired through login.
+Private endpoints require a valid **token** to be included in the header of the request. A token can be acquired through registration or login after.
 
 Token is valid for 1 month.
 
@@ -13,7 +13,7 @@ Once token is obtained, it needs to be added to requests in the header as `x-aut
 
 | Description                              | Method  | URL                             | Authentication |
 |------------------------------------------|---------|---------------------------------|----------------|
-| [Register User](#)                       | `POST`  | `/users`                        | no             |
+| [Register User](https://github.com/jpacsai/Dev-Connector/wiki/Register-User)| `POST`| `/users`| no |
 | [Delete user & profile](#)               | `DELETE`| `/users/:user_id`               | **yes**        |
 | [Login](#)                               | `POST`  | `/auth`                         | no             |
 | [Me](#)                                  | `GET`   | `/auth`                         | **yes**        |

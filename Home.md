@@ -1,4 +1,4 @@
-## Base url: 
+## Base API url: 
 `https://localhost:5000/api`
 
 ## Authentication:

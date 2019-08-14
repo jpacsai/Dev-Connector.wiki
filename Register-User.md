@@ -1,5 +1,3 @@
-## Register User
-
 **URL**: `/users`  
 
 **Method**: `POST`  

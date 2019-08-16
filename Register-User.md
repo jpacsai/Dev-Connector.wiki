@@ -6,11 +6,11 @@
 
 **Body fields**:
 
-| Field                   | Type      | Required  | Note                        |
-|-------------------------|-----------|-----------|-----------------------------|
-| `name`                  | `String`  | yes       |                             |
-| `email`                 | `String`  | yes       | valid email form, unique    |
-| `password`              | `String`  | yes       | 6 or more characters        |
+| Field                   | Type      | Required  | Validation                  |Note            |
+|-------------------------|-----------|-----------|-----------------------------|----------------|
+| `name`                  | `String`  | yes       |                             |                |
+| `email`                 | `String`  | yes       | valid email form, unique    |                |
+| `password`              | `String`  | yes       | 6 or more characters        |                |
 
 ### Success Response
 

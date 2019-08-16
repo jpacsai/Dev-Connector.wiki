@@ -21,7 +21,10 @@ Once token is obtained, it needs to be added to requests in the header as `x-aut
 | [All profiles](#)                        | `GET`   | `/profile`                      | no             |
 | [My profile](#)                          | `GET`   | `/profile/me`                   | **yes**        |
 | [Profile by user ID](#)                  | `GET`   | `/profile/user/:user_id`        | no             |
-| [Add experience](#)                      | `PUT`   | `/profile/experience`           | **yes**        |
+| [Add experience](#)                      | `POST`  | `/profile/experience`           | **yes**        |
+| [Update experience](#)                   | `PUT`   | `/profile/experience/:exp_id`   | **yes**        |
 | [Delete experience](#)                   | `DELETE`| `/profile/experience/:exp_id`   | **yes**        |
-| [Add education](#)                       | `PUT`   | `/profile/education`            | **yes**        |
+| [Add education](#)                       | `POST`  | `/profile/education`            | **yes**        |
+| [Update education](#)                    | `PUT`   | `/profile/education/:edu_id`    | **yes**        |
 | [Delete education](#)                    | `DELETE`| `/profile/education/:edu_id`    | **yes**        |
+| [GitHub repos](#)                        | `GET`   | `/profile/github/:username`     | no             |
